@@ -16,7 +16,7 @@ jobs:
   format-code:
     if: |
       github.repository_owner != 'RT-Thread'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     env:
       HEAD_OWNER: ${{ github.repository_owner }}
       SOURCE_REPOSITORY: ${{ github.repository }}
