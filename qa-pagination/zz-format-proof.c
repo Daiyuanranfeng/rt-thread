@@ -1,1 +1,4 @@
-int pagination_proof(void){return 42;}
+int pagination_proof(void)
+{
+    return 42;
+}
